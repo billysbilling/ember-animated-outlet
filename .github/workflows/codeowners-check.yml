@@ -12,4 +12,4 @@ permissions:
 
 jobs:
   check-codeowners:
-    uses: shine-foundation/github-actions/.github/workflows/github__codeowners-coverage.yml@v3
+    uses: shine-foundation/github-actions/.github/workflows/github__codeowners-coverage.yml@v6
