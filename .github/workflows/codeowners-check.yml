@@ -7,6 +7,9 @@ name: CODEOWNERS Check
 on:
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
   check-codeowners:
     uses: shine-foundation/github-actions/.github/workflows/github__codeowners-coverage.yml@v3
